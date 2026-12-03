@@ -2,6 +2,7 @@
 
 - **Methodology:** BEM + ITCSS
 - **Figma template:** https://www.figma.com/design/xIVUXiPZ3hdpEFiIC0qbTL/BOSE-New-Version?node-id=6802-139&p=f&t=Skvqrbk4qw0MADZ2-0
+- **Demo:** [https://veronikasakhruk.github.io/landing-nothing/](https://veronikasakhruk.github.io/landing-nothing/)
 
 ## Command list
 
@@ -59,3 +60,12 @@ src/styles/
 | 320              |    2    |     130px      |  20px  |           20px           |
 | 744              |    6    |      80px      |  24px  |           72px           |
 | 1260 (max width) |   12    |      63px      |  24px  | 120px (контент — 1020px) |
+
+## TESTS
+
+- PageSpeed Insights: https://pagespeed.web.dev/analysis/https-veronikasakhruk-github-io-landing-nothing/l8ta8koc8xtwk499z1g3wt?form_factor=mobile
+- W3 Validator: https://validator.w3.org/nu/?level=warning&doc=https%3A%2F%2Fveronikasakhruk.github.io%2Flanding-nothing%2F
+- Perfect pixel screenshots:
+  ![Test Desktop](TestResults/desktop.png.github.io-2026-11-23-10-55-02.png)
+  ![Test Tablet](TestResults/tablet.png.github.io-2026-11-23-10-55-45.png)
+  ![Test Mobile](TestResults/mobile.png.github.io-2026-11-23-10-56-32.png)
